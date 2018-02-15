@@ -3,9 +3,5 @@
 
 #### yes, even hidden code blocks!
 
-```python
-print("hello world!")
-```
-
 </p>
 </details>
