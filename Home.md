@@ -1,9 +1,9 @@
-<details><summary>CLICK ME</summary>
+*<details><summary>CLICK ME</summary>
 <p>
-    * <details><summary>Click Me 2</summary
+    *<details><summary>Click Me 2</summary
     <p>
     </p>
-    </details
+    </details>
 #### yes, even hidden code blocks!
 
 </p>
