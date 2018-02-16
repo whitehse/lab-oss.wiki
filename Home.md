@@ -1,5 +1,6 @@
 * dc=example,dc=com
     * ou=people
+        * uid=jsmith@example.com
     * ou=hosts
         * host
             * port
