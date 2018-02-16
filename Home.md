@@ -8,3 +8,8 @@
             * bgp
                 * neighbor
     * ou=ips
+        * ip
+    * ou=cable_segments
+        * cable_segment
+    * ou=services
+        * service
