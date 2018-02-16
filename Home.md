@@ -1,6 +1,7 @@
 * dc=example,dc=com
     * ou=hosts
-        * port
-        * interface
-        * vlan
+        * host
+            * port
+            * interface
+            * vlan
     * ou=ips
