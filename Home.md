@@ -1,4 +1,6 @@
 * dc=example,dc=com
+    * ou=people
+        * ou=employees
     * ou=hosts
         * host
             * port
