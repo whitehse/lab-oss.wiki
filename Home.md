@@ -4,4 +4,7 @@
             * port
             * interface
             * vlan
+            * vrf
+            * bgp
+                * neighbor
     * ou=ips
